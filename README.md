@@ -21,8 +21,8 @@ Puentes Project was a platform that highlighted individuals and initiatives that
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/DarioArzaba/PuentesProjectSite
-   cd PuentesProjectSite
+   git clone https://github.com/DarioArzaba/Puentes-Project-Site-Optimized
+   cd Puentes-Project-Site-Optimized
    ```
 3. Modify `index`, `main.js` and `main.css` files.
 
